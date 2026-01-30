@@ -1,0 +1,17 @@
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.csproj.AssemblyReference.cache
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.AssemblyInfoInputs.cache
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.AssemblyInfo.cs
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.csproj.CoreCompileInputs.cache
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\bin\Debug\net8.0\MovieApp.Repository.deps.json
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\bin\Debug\net8.0\MovieApp.Repository.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\bin\Debug\net8.0\MovieApp.Repository.pdb
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\bin\Debug\net8.0\MovieApp.Domain.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\bin\Debug\net8.0\MovieApp.Domain.pdb
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.5E0AECC5.Up2Date
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\refint\MovieApp.Repository.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.pdb
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\ref\MovieApp.Repository.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\bin\Debug\net8.0\MovieApp.Repository.runtimeconfig.json
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Repository\obj\Debug\net8.0\MovieApp.Repository.genruntimeconfig.cache

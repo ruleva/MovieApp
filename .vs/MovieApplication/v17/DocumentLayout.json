@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77ACCE3F-E6C6-4F60-995C-FBBF08E06ED2}|MovieApp.Service\\MovieApp.Service.csproj|c:\\users\\rulev\\downloads\\eshopapplication_is_25-main\\eshopapplication_is_25-main\\eshopapplication\\movieapp.service\\movieapp.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{77ACCE3F-E6C6-4F60-995C-FBBF08E06ED2}|MovieApp.Service\\MovieApp.Service.csproj|solutionrelative:movieapp.service\\movieapp.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C8FA218-AB3C-4CC7-9AEC-95A3DF21E6CD}|MovieApp.Repository\\MovieApp.Repository.csproj|c:\\users\\rulev\\downloads\\eshopapplication_is_25-main\\eshopapplication_is_25-main\\eshopapplication\\movieapp.repository\\movieapp.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C8FA218-AB3C-4CC7-9AEC-95A3DF21E6CD}|MovieApp.Repository\\MovieApp.Repository.csproj|solutionrelative:movieapp.repository\\movieapp.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\MovieApp.Web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Web\\MovieApp.Web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Web\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Repository\\ApplicationDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Repository\\ApplicationDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\TmdbClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Service\\Implementation\\TmdbClient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Repository\\MovieApp.Repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Repository\\MovieApp.Repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\BaseEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Domain\\DomainModels\\BaseEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Domain\\DomainModels\\Movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\MovieApp.Service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Service\\MovieApp.Service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\MovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Service\\Implementation\\MovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Web\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Domain\\DomainModels\\Review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Watchlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Domain\\DomainModels\\Watchlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\ReviewsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Web\\Controllers\\API\\ReviewsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\ReviewService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Service\\Implementation\\ReviewService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Interface\\IReviewService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Service\\Interface\\IReviewService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\WatchlistsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Web\\Controllers\\API\\WatchlistsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Interface\\IMovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Service\\Interface\\IMovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\MoviesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EShop.Web\\Controllers\\API\\MoviesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovieApp.Service",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\MovieApp.Service\\MovieApp.Service.csproj",
+              "RelativeDocumentMoniker": "MovieApp.Service\\MovieApp.Service.csproj",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\MovieApp.Service\\MovieApp.Service.csproj",
+              "RelativeToolTip": "MovieApp.Service\\MovieApp.Service.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T16:38:59.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovieApp.Repository",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\MovieApp.Repository\\MovieApp.Repository.csproj",
+              "RelativeDocumentMoniker": "MovieApp.Repository\\MovieApp.Repository.csproj",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\MovieApp.Repository\\MovieApp.Repository.csproj",
+              "RelativeToolTip": "MovieApp.Repository\\MovieApp.Repository.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T16:38:26.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "EShop.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\appsettings.json",
+              "RelativeToolTip": "EShop.Web\\appsettings.json",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABYAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-15T12:14:47.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieApp.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\MovieApp.Web.csproj",
+              "RelativeDocumentMoniker": "EShop.Web\\MovieApp.Web.csproj",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\MovieApp.Web.csproj",
+              "RelativeToolTip": "EShop.Web\\MovieApp.Web.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-15T13:03:38.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EShop.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EShop.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-29T15:49:15.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Repository\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EShop.Repository\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Repository\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EShop.Repository\\ApplicationDbContext.cs",
+              "ViewState": "AQIAADcAAAAAAAAAAAA0wD8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:41:08.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TmdbClient.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\TmdbClient.cs",
+              "RelativeDocumentMoniker": "EShop.Service\\Implementation\\TmdbClient.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\TmdbClient.cs",
+              "RelativeToolTip": "EShop.Service\\Implementation\\TmdbClient.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:27:23.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MovieApp.Repository.csproj",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Repository\\MovieApp.Repository.csproj",
+              "RelativeDocumentMoniker": "EShop.Repository\\MovieApp.Repository.csproj",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Repository\\MovieApp.Repository.csproj",
+              "RelativeToolTip": "EShop.Repository\\MovieApp.Repository.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAABWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T14:52:47.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "EShop.Domain\\DomainModels\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\BaseEntity.cs",
+              "RelativeToolTip": "EShop.Domain\\DomainModels\\BaseEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:10:08.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Movie.cs",
+              "RelativeDocumentMoniker": "EShop.Domain\\DomainModels\\Movie.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Movie.cs",
+              "RelativeToolTip": "EShop.Domain\\DomainModels\\Movie.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:07:54.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MovieApp.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\MovieApp.Service.csproj",
+              "RelativeDocumentMoniker": "EShop.Service\\MovieApp.Service.csproj",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\MovieApp.Service.csproj",
+              "RelativeToolTip": "EShop.Service\\MovieApp.Service.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-15T13:03:37.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\MovieService.cs",
+              "RelativeDocumentMoniker": "EShop.Service\\Implementation\\MovieService.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\MovieService.cs",
+              "RelativeToolTip": "EShop.Service\\Implementation\\MovieService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Program.cs",
+              "RelativeDocumentMoniker": "EShop.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Program.cs",
+              "RelativeToolTip": "EShop.Web\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T12:16:55.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Review.cs",
+              "RelativeDocumentMoniker": "EShop.Domain\\DomainModels\\Review.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Review.cs",
+              "RelativeToolTip": "EShop.Domain\\DomainModels\\Review.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:10:13.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Watchlist.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Watchlist.cs",
+              "RelativeDocumentMoniker": "EShop.Domain\\DomainModels\\Watchlist.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Domain\\DomainModels\\Watchlist.cs",
+              "RelativeToolTip": "EShop.Domain\\DomainModels\\Watchlist.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:10:15.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "EShop.Web\\Controllers\\API\\ReviewsController.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\ReviewsController.cs",
+              "RelativeToolTip": "EShop.Web\\Controllers\\API\\ReviewsController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAuwA0AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:26.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\ReviewService.cs",
+              "RelativeDocumentMoniker": "EShop.Service\\Implementation\\ReviewService.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Implementation\\ReviewService.cs",
+              "RelativeToolTip": "EShop.Service\\Implementation\\ReviewService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:10.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IReviewService.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Interface\\IReviewService.cs",
+              "RelativeDocumentMoniker": "EShop.Service\\Interface\\IReviewService.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Interface\\IReviewService.cs",
+              "RelativeToolTip": "EShop.Service\\Interface\\IReviewService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:16.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WatchlistsController.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\WatchlistsController.cs",
+              "RelativeDocumentMoniker": "EShop.Web\\Controllers\\API\\WatchlistsController.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\WatchlistsController.cs",
+              "RelativeToolTip": "EShop.Web\\Controllers\\API\\WatchlistsController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAuwA0AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:36.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Interface\\IMovieService.cs",
+              "RelativeDocumentMoniker": "EShop.Service\\Interface\\IMovieService.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Service\\Interface\\IMovieService.cs",
+              "RelativeToolTip": "EShop.Service\\Interface\\IMovieService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:45:59.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\MoviesController.cs",
+              "RelativeDocumentMoniker": "EShop.Web\\Controllers\\API\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\rulev\\Downloads\\EShopApplication_IS_25-main\\EShopApplication_IS_25-main\\EShopApplication\\EShop.Web\\Controllers\\API\\MoviesController.cs",
+              "RelativeToolTip": "EShop.Web\\Controllers\\API\\MoviesController.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:45:13.797Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

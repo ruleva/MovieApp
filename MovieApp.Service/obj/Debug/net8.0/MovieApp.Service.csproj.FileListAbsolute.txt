@@ -1,0 +1,17 @@
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.Service.csproj.AssemblyReference.cache
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.Service.AssemblyInfoInputs.cache
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.Service.AssemblyInfo.cs
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.Service.csproj.CoreCompileInputs.cache
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\bin\Debug\net8.0\MovieApp.Service.deps.json
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\bin\Debug\net8.0\MovieApp.Service.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\bin\Debug\net8.0\MovieApp.Service.pdb
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\bin\Debug\net8.0\MovieApp.Domain.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\bin\Debug\net8.0\MovieApp.Repository.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\bin\Debug\net8.0\MovieApp.Domain.pdb
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\bin\Debug\net8.0\MovieApp.Repository.pdb
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.0F654F2B.Up2Date
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.Service.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\refint\MovieApp.Service.dll
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\MovieApp.Service.pdb
+C:\Users\rulev\Downloads\EShopApplication_IS_25-main\EShopApplication_IS_25-main\EShopApplication\MovieApp.Service\obj\Debug\net8.0\ref\MovieApp.Service.dll
